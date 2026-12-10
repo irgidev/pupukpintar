@@ -892,7 +892,7 @@ def bab8():
         ["Tingkat keberhasilan langkah", "Langkah lulus dibagi seluruh langkah", "20 dari 20 (100 persen)"],
         ["Alur kritis tiga ketukan", "Penghitungan ketukan pada skenario S-04", "3 ketukan dari beranda sampai hasil"],
         ["Kejadian tersesat atau galat konsol", "Perekaman konsol browser selama perjalanan", "Nol galat konsol"],
-        ["Luapan tampilan", "Pengukuran scrollWidth pada empat layar kunci", "Nol piksel luapan"],
+        ["Luapan tampilan", "Pengukuran scrollWidth dan lebar elemen pada delapan layar, dua lebar perangkat (audit_ui.py)", "Nol piksel luapan"],
         ["Kontrol yang mati", "Perjalanan klik pada setiap tombol, chip, segmen, panel verifikasi", "Semua kontrol punya efek nyata (paket mengubah biaya, verifikasi mengubah status, dst)"],
     ], lebar=[4.0, 6.4, 5.6], ukuran=9.5)
     p("Dari sisi kepercayaan, seluruh hasil memuat badge keyakinan, penjelasan, dan disclaimer, dan sistem berani menyembunyikan angka pada kasus luar sebaran (Gambar 6.9). Dua hal ini menurut kami adalah fondasi kepercayaan yang paling penting sebelum pilot.")
@@ -908,6 +908,8 @@ def bab8():
         ["Unit lanskap SAFRONS berukuran besar sehingga tidak mewakili petak petani", "Perbandingan bentuk unit lanskap dengan petak tipikal 0,25 sampai 2 hektar", "Bentuk dan luas lahan terpilih tidak sesuai lahan nyata pengguna", "Tinggi", "Alat gambar dihapus; pemilihan unit diperkuat dengan pencarian nama, pembesaran ke unit terpilih, label nama pada peta, info strip live, dan legenda pH (uji otomatis pada perjalanan UI)"],
         ["Latar peta daring (tile OpenStreetMap) membuat tampilan peta tidak konsisten di sebagian peramban", "Tile gagal atau terlambat dimuat pada webview sehingga latar peta patah di balik poligon", "Peta terlihat rusak dan menambah dependensi jaringan pada demo", "Sedang", "Basemap daring dihapus bersama pustaka Leaflet, peta dibangun ulang sebagai kanvas vektor SVG mandiri yang bebas internet dan konsisten di semua peramban"],
         ["Alat gambar petak menambah langkah tanpa menjawab kebingungan nama daerah", "Percobaan alur gambar: pengguna tetap tak tahu unit mana yang tepat untuk lahannya", "Registrasi lahan terasa rumit dan pemilihan unit tetap menggantung", "Sedang", "Alat gambar dihapus; pemilihan unit diperkuat dengan pencarian nama, pembesaran unit terpilih, label peta, info strip live, dan legenda pH (uji otomatis)"],
+        ["Kartu lahan meluap horizontal saat nama lahan panjang, tombol Pakai dan Hapus terdorong keluar kartu dan tidak terjangkau pada desktop", "Laporan pengguna dengan tangkapan layar ponsel dan desktop, dikonfirmasi audit lebar elemen (konten kartu 848 piksel pada layar 390 piksel)", "Konten dan aksi utama tidak bisa dijangkau pengguna", "Tinggi", "Tata letak kartu dibenahi: teks melipat di dalam kartu, kolom tombol berukuran tetap, gulir horizontal ditutup; audit otomatis delapan layar pada dua lebar perangkat kini nol luapan"],
+        ["Keterangan teknis pada peta dan panel profil kurang rapi untuk petani", "Laporan pengguna: keterangan kanvas vektor tidak perlu ditampilkan, legenda pH pecah antar butir, kartu unit terpilih dan metrik model berupa teks padat", "Antarmuka terasa tidak dirawat dan memuat istilah teknis yang tidak dibutuhkan petani", "Rendah", "Keterangan teknis dihapus, legenda dipecah per butir warna plus label, info strip dua baris, kartu unit terpilih memakai chip hara, metrik model disusun baris label-nilai dengan desimal Indonesia"],
     ], lebar=[4.0, 3.8, 3.6, 1.8, 4.0], ukuran=9)
 
     h2("8.5 Iterasi yang dilakukan")
@@ -920,6 +922,8 @@ def bab8():
         ["6", "Alat gambar petak dicoba sebagai jalur utama pendaftaran lahan, luas terukur otomatis dari geometri", "Unit lanskap SAFRONS berbentuk besar dan tidak mewakili petak individu"],
         ["7", "Peta dibangun ulang sebagai kanvas vektor SVG mandiri tanpa Leaflet dan tanpa tile daring, lengkap dengan pan, zum, dan tooltip sendiri", "Latar daring membuat UI peta tidak konsisten dan rentan kegagalan jaringan"],
         ["8", "Alat gambar dihapus, pemilihan unit diperkuat dengan pencarian nama, pembesaran unit terpilih, label peta, info strip live, dan legenda pH", "Alat gambar menambah beban tanpa menjawab kebingungan nama daerah"],
+        ["9", "Kartu lahan dibenahi: nama dan keterangan melipat di dalam kartu, kolom tombol Pakai dan Hapus berukuran tetap, gulir horizontal ditutup, ditambah skrip audit overflow otomatis (audit_ui.py)", "Nama lahan panjang mendorong tombol keluar kartu hingga tidak bisa diklik pada desktop"],
+        ["10", "Kerapian panel diperbarui: legenda pH dipecah per butir, info strip dua baris, kartu unit terpilih memakai chip hara dan kalimat yang lebih pendek, metrik model pada Profil disusun baris label-nilai, keterangan teknis dihapus dari layar", "Panel peta dan profil terasa padat dan teknis bagi petani"],
     ], lebar=[1.4, 7.0, 7.6], ukuran=9.5)
 
     h2("8.6 Status akhir MVQ")
