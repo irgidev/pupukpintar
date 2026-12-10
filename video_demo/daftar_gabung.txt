@@ -11,5 +11,4 @@ file C:/Documents/Desktop/Project/PPKBP/pupukpintar/video_demo/seg_main_09.mp4
 file C:/Documents/Desktop/Project/PPKBP/pupukpintar/video_demo/seg_main_10.mp4
 file C:/Documents/Desktop/Project/PPKBP/pupukpintar/video_demo/seg_main_11.mp4
 file C:/Documents/Desktop/Project/PPKBP/pupukpintar/video_demo/seg_main_12.mp4
-file C:/Documents/Desktop/Project/PPKBP/pupukpintar/video_demo/seg_main_13.mp4
 file C:/Documents/Desktop/Project/PPKBP/pupukpintar/video_demo/seg_outro.mp4

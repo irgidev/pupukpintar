@@ -1,2 +1,2 @@
-video: C:\Documents\Desktop\Project\PPKBP\pupukpintar\video_demo\page@26b5948d51e544205f2db88a6865565c.webm
+video: C:\Documents\Desktop\Project\PPKBP\pupukpintar\video_demo\page@7249dc8081d5b3da26dc00087cd2f67a.webm
 langkah: 13

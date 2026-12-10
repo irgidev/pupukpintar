@@ -1,13 +1,13 @@
 [
  {
-  "mulai": 1.78,
+  "mulai": 5.02,
   "durasi": 4.0,
   "teks": "Halaman pembuka PupukPintar: aplikasi rekomendasi dosis pupuk N-P-K per lahan",
   "panah": null,
   "anchor": "anchor_00.png"
  },
  {
-  "mulai": 3.68,
+  "mulai": 6.74,
   "durasi": 2.2,
   "teks": "Pengguna menyetujui pengelolaan data sebelum memakai aplikasi",
   "panah": [
@@ -17,14 +17,14 @@
   "anchor": "anchor_01.png"
  },
  {
-  "mulai": 6.38,
+  "mulai": 9.49,
   "durasi": 3.4,
   "teks": "Beranda: ringkasan lahan aktif dan pintasan cepat ke fitur utama",
   "panah": null,
   "anchor": "anchor_02.png"
  },
  {
-  "mulai": 15.01,
+  "mulai": 17.71,
   "durasi": 5.0,
   "teks": "Peta vektor 191 unit lahan SAFRONS wilayah Bogor, bekerja tanpa internet",
   "panah": [
@@ -34,7 +34,7 @@
   "anchor": "anchor_03.png"
  },
  {
-  "mulai": 17.42,
+  "mulai": 20.09,
   "durasi": 4.5,
   "teks": "Unit Bogor dipilih: peta membesarkan unit dengan label nama",
   "panah": [
@@ -44,14 +44,14 @@
   "anchor": "anchor_04.png"
  },
  {
-  "mulai": 27.49,
+  "mulai": 30.26,
   "durasi": 3.4,
   "teks": "Lahan tersimpan: unit peta, pH, dan status hara ikut tercatat",
   "panah": null,
   "anchor": "anchor_05.png"
  },
  {
-  "mulai": 31.01,
+  "mulai": 33.77,
   "durasi": 4.6,
   "teks": "Formulir rekomendasi: pilih petak lahan, komoditas, dan target hasil",
   "panah": [
@@ -61,7 +61,7 @@
   "anchor": "anchor_06.png"
  },
  {
-  "mulai": 34.01,
+  "mulai": 37.02,
   "durasi": 5.0,
   "teks": "Hasil AI: dosis N-P-K per lahan dengan tingkat keyakinan model",
   "panah": [
@@ -71,35 +71,35 @@
   "anchor": "anchor_07.png"
  },
  {
-  "mulai": 37.19,
+  "mulai": 40.07,
   "durasi": 3.4,
   "teks": "Paket sesuai modal: kebutuhan pupuk per petak dan estimasi biaya berubah",
   "panah": null,
   "anchor": "anchor_08.png"
  },
  {
-  "mulai": 42.41,
+  "mulai": 45.37,
   "durasi": 3.2,
   "teks": "Hasil dikirim ke penyuluh untuk verifikasi sebelum dipakai",
   "panah": null,
   "anchor": "anchor_09.png"
  },
  {
-  "mulai": 45.01,
+  "mulai": 47.87,
   "durasi": 3.2,
   "teks": "Riwayat rekomendasi tersimpan per petak dan per musim",
   "panah": null,
   "anchor": "anchor_10.png"
  },
  {
-  "mulai": 48.29,
+  "mulai": 51.0,
   "durasi": 3.4,
   "teks": "Papan penyuluhan: tips pemupukan dan verifikasi oleh penyuluh",
   "panah": null,
   "anchor": "anchor_11.png"
  },
  {
-  "mulai": 52.86,
+  "mulai": 55.47,
   "durasi": 4.6,
   "teks": "Profil: metrik model transparan (agreement 95 persen pada data uji)",
   "panah": null,
