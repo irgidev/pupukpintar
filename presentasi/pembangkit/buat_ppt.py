@@ -326,7 +326,7 @@ def slide4():
     kepala_konten(s, "DEMO PRODUK", "Demo: dari masukan sampai hasil AI",
                   "KRITERIA: FUNCTIONALITY & AI INTEGRATION", 4)
 
-    kotak_teks(s, 0.55, 2.1, 3.3, 0.4, "Layar hasil untuk padi, 0,75 ha (F-03, F-04)", ukuran=10.5, warna=ABU)
+    kotak_teks(s, 0.55, 2.1, 3.3, 0.4, "Layar hasil untuk padi, 0,5 ha (F-03, F-04)", ukuran=10.5, warna=ABU)
     w = tambah_tangkapan(s, "09-hasil-rekomendasi.png", 0.55, 2.5, 4.55)
     # bingkai tipis
     bing = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0.55), Inches(2.5), Inches(w), Inches(4.55))

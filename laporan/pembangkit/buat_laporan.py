@@ -936,7 +936,7 @@ def bab8():
         ["Pengguna uji dijelaskan profil dan kedudukannya", "Terpenuhi, termasuk pengakuan bahwa petani sasaran belum menjadi penguji"],
         ["Setiap metrik MVQ diuji dan dilaporkan", "Terpenuhi (Tabel 8.3)"],
         ["Data uji terpisah dari data latih", "Terpenuhi (holdout seed 7, keterangan di 8.2)"],
-        ["Temuan buruk dilaporkan", "Terpenuhi (Tabel 8.6, lima temuan dengan parahan)"],
+        ["Temuan buruk dilaporkan", "Terpenuhi (Tabel 8.6, sebelas temuan beserta tingkat keparahannya)"],
         ["Tiap iterasi dikaitkan temuan", "Terpenuhi (Tabel 8.7)"],
         ["Data mentah dan formulir umpan balik di lampiran", "Terpenuhi (Lampiran D)"],
     ])
